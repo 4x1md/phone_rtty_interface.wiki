@@ -2,7 +2,7 @@
 
 All the measurements in this document are based on the following schematic diagram with the values and part numbers stated on it. The circuit was tested with Samsung Galaxy S7 cellular phone.
 
-![Schematic](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/circuit_descr.png)
+![Schematic](./images/circuit_descr.png)
 
 ### Receiving mode
 
@@ -58,11 +58,11 @@ The reference point is on the transceiver ground i.e. minus of C5 and emitter of
 
 ### 250 Hz
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_001.png)
+![Oscilloscope output](./images/oscillograms/osc_001.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_002.png)
+![Oscilloscope output](./images/oscillograms/osc_002.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_003.png)
+![Oscilloscope output](./images/oscillograms/osc_003.png)
 
 Some points to note:
 
@@ -77,31 +77,31 @@ resulting in collector current of ```0.048 mA * 35 = 1.68 mA``` which is at leas
  
 ### 500 Hz
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_004.png)
+![Oscilloscope output](./images/oscillograms/osc_004.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_005.png)
+![Oscilloscope output](./images/oscillograms/osc_005.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_006.png)
+![Oscilloscope output](./images/oscillograms/osc_006.png)
 
 Here we see that the ripple voltage on C6 is smaller than on 250 Hz and is 32mV. Other parameters didn't change.
 
 ### 1000 Hz
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_008.png)
+![Oscilloscope output](./images/oscillograms/osc_008.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_009.png)
+![Oscilloscope output](./images/oscillograms/osc_009.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_010.png)
+![Oscilloscope output](./images/oscillograms/osc_010.png)
 
 The ripple voltage on C6 became 16.8mV.
 
 ### 2000 Hz
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_011.png)
+![Oscilloscope output](./images/oscillograms/osc_011.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_012.png)
+![Oscilloscope output](./images/oscillograms/osc_012.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_013.png)
+![Oscilloscope output](./images/oscillograms/osc_013.png)
 
 The ripple voltage on C6 became 12.8mV.
 
@@ -111,9 +111,9 @@ The next test was done with output frequency of 1000 Hz and output volume set to
 
 ![Output volume](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/s7_mid_volume.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_014.png)
+![Oscilloscope output](./images/oscillograms/osc_014.png)
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_015.png)
+![Oscilloscope output](./images/oscillograms/osc_015.png)
 
 The input amplitude is about 75mVpp. The output amplitude almost did not change but the duty cycle became closer to 50%.
 
@@ -123,6 +123,6 @@ Rectified DC voltage on C6 is 600mV with the ripple of about 30mV.
 
 The next waveforms were taken with output volume set to about one third.
 
-![Oscilloscope output](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/oscillograms/osc_016.png)
+![Oscilloscope output](./images/oscillograms/osc_016.png)
 
 They show relatively clean sinusoidal signal on the output. The rectified DC is 488mV which is not enough to drive Q2 into saturation.
