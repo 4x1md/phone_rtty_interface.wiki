@@ -109,7 +109,7 @@ The ripple voltage on C6 became 12.8mV.
 
 The next test was done with output frequency of 1000 Hz and output volume set to about 50%.
 
-![Output volume](https://raw.githubusercontent.com/4x1md/phone_rtty_interface/master/docs/images/s7_mid_volume.png)
+![Output volume](./images/s7_mid_volume.png)
 
 ![Oscilloscope output](./images/oscillograms/osc_014.png)
 
